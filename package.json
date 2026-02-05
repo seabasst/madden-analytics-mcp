@@ -1,0 +1,31 @@
+{
+  "name": "madden-analytics-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for Madden Analytics API — secure, logged, rate-limited",
+  "type": "module",
+  "main": "./index.js",
+  "bin": {
+    "madden-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["mcp", "madden-analytics", "retail", "inventory", "read-only", "model-context-protocol"],
+  "author": "Kiri Media",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seabasst/madden-analytics-mcp.git"
+  },
+  "homepage": "https://github.com/seabasst/madden-analytics-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/seabasst/madden-analytics-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.67"
+  }
+}
